@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="vi" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile – Đỗ Chí Thịnh</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <style>
+    body { box-sizing: border-box; }
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.85); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .animate-fade-up { animation: fadeInUp .8s ease-out forwards; }
+    .animate-scale { animation: scaleIn .6s ease-out forwards; }
+    .animate-slide-left { animation: slideInLeft .6s ease-out forwards; }
+
+    .delay-100 { animation-delay: .1s }
+    .delay-200 { animation-delay: .2s }
+    .delay-300 { animation-delay: .3s }
+    .delay-400 { animation-delay: .4s }
+
+    .card-hover { transition: all .3s ease }
+    .card-hover:hover { transform: translateY(-6px) }
+  </style>
+</head>
+
+<body class="h-full font-body text-white">
+
+<div class="min-h-screen bg-gradient-to-br from-[#1a1a2e] via-[#16213e] to-[#0f3460]">
+  <div class="max-w-5xl mx-auto px-4 py-12">
+
+    <!-- HEADER -->
+    <header class="text-center mb-16 opacity-0 animate-fade-up">
+      <div class="relative inline-block mb-6 opacity-0 animate-scale delay-100">
+        <div class="w-40 h-40 rounded-full p-1 bg-gradient-to-br from-[#e94560] to-[#ff6b6b]">
+          <div class="w-full h-full rounded-full overflow-hidden bg-[#1a1a2e]">
+            <img src="avatar.jpg" alt="Đỗ Chí Thịnh"
+                 class="w-full h-full object-cover object-top">
+          </div>
+        </div>
+      </div>
+
+      <h1 class="font-heading text-4xl sm:text-5xl font-bold mb-3 delay-200 animate-fade-up">
+        Đỗ Chí Thịnh
+      </h1>
+
+      <p class="text-xl text-[#e94560] mb-4 delay-300 animate-fade-up">
+        Sinh viên Công nghệ Thông tin – Web Developer
+      </p>
+
+      <p class="max-w-2xl mx-auto text-gray-300 delay-400 animate-fade-up">
+        Sinh viên CNTT định hướng phát triển trong lĩnh vực Lập trình Web,
+        có khả năng xây dựng giao diện website, hiểu quy trình phát triển
+        ứng dụng web cơ bản và chủ động tự học công nghệ mới.
+      </p>
+    </header>
+
+    <!-- MAIN -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+      <!-- LEFT -->
+      <div class="lg:col-span-2 space-y-8">
+
+        <!-- ABOUT -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-200 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-4">👋 Giới thiệu</h2>
+          <p class="text-gray-300 leading-relaxed">
+            Tôi là sinh viên Công nghệ Thông tin tại Trường Đại học Nam Cần Thơ.
+            Tôi có nền tảng HTML, CSS, JavaScript, Responsive Web Design,
+            hiểu các bước xây dựng ứng dụng web và mong muốn tham gia
+            môi trường thực tập chuyên nghiệp để tích lũy kinh nghiệm thực tế.
+          </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-300 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-6">💻 Kỹ năng</h2>
+
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-1">
+                <span>HTML / CSS</span><span class="text-[#e94560]">85%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-full w-[85%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <span>JavaScript</span><span class="text-[#e94560]">75%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-full w-[75%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-1">
+                <span>Responsive Web Design</span><span class="text-[#e94560]">80%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-full w-[80%] bg-gradient-to-r from-[#e94560] to-[#ff6b6b] rounded"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-slide-left delay-400 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-6">📂 Dự án</h2>
+
+          <div>
+            <h3 class="text-xl font-semibold">Website Quản Lý Quán Ăn</h3>
+            <p class="text-gray-400">2024 – 02/2025</p>
+            <p class="text-gray-300 mt-2">
+              Xây dựng hệ thống quản lý quán ăn hỗ trợ theo dõi thực đơn,
+              đơn hàng và doanh thu hằng ngày.
+            </p>
+            <ul class="list-disc list-inside text-gray-300 mt-2 space-y-1">
+              <li>Quản lý thực đơn (thêm, sửa, xóa)</li>
+              <li>Tạo và xử lý đơn hàng tại quầy</li>
+              <li>Tính tổng tiền và trạng thái đơn</li>
+              <li>Thống kê doanh thu theo ngày</li>
+            </ul>
+            <p class="text-gray-400 mt-2">
+              Công nghệ: HTML, CSS, JavaScript, MySQL (cơ bản)
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="space-y-8">
+
+        <!-- CONTACT -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-300 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-5">📞 Liên hệ</h2>
+          <ul class="space-y-4 text-gray-300">
+            <li>📧 dochithinh2004@gmail.com</li>
+            <li>📱 0346 964 593</li>
+            <li>📍 Cần Thơ, Việt Nam</li>
+          </ul>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="p-6 rounded-2xl card-hover opacity-0 animate-fade-up delay-400 bg-white/5 backdrop-blur">
+          <h2 class="font-heading text-2xl mb-4">🎓 Học vấn</h2>
+          <p class="font-semibold">Đại học Nam Cần Thơ</p>
+          <p class="text-gray-400">Cử nhân Công nghệ Thông tin</p>
+          <p class="text-gray-400">10/2022 – Hiện tại</p>
+        </section>
+
+        <a href="mailto:dochithinh2004@gmail.com"
+           class="block text-center py-4 rounded-xl font-semibold text-lg
+                  bg-gradient-to-r from-[#e94560] to-[#ff6b6b]
+                  hover:scale-105 transition">
+          💬 Liên hệ ngay
+        </a>
+      </div>
+    </div>
+
+    <footer class="text-center mt-16 text-gray-400">
+      © 2026 • Đỗ Chí Thịnh
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>
